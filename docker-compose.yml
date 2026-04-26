@@ -1,0 +1,13 @@
+
+services:
+  app1:
+    build : ./app1
+    ports:
+      - "5000:5000"
+    container_name : app1
+
+  app2:
+    build : ./app2
+    container_name : app2
+    depends_on:
+      - app1
